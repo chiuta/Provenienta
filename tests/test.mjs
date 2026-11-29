@@ -304,7 +304,7 @@ await test('export JSON/Markdown: fără conținut de fișier, miniaturi sau num
 });
 await test('8 limbi: aceleași chei, selector, persistență, html[lang], fără termeni interziși', async () => {
   const p = await openApp();
-  const info = await p.evaluate(() => { const T = window.Provenienta.T; const ro = Object.keys(T.ro).sort(); const out = {}; for (const l of Object.keys(T)) { const k = Object.keys(T[l]).sort(); out[l] = { missing: ro.filter((x) => !k.includes(x)), extra: k.filter((x) => !ro.includes(x)), empty: k.filter((x) => !String(T[l][x]).trim()) }; } return { langs: Object.keys(T), out, all: JSON.stringify(T) }; });
+  const info = await p.evaluate(() => { const T = window.Provenienta.T; const ro = Object.keys(T.ro).sort(); const out = {}; for (const l of Object.keys(T)) { const k = Object.keys(T[l]).sort(); out[l] = { missing: ro.filter((x) => !k.includes(x)), extra: k.filter((x) => !ro.includes(x)), empty: k.filter((x) => !String(T[l][x]).trim()) }; } const noNeg = {}; for (const l of Object.keys(T)) { noNeg[l] = {}; for (const k of Object.keys(T[l])) if (k !== 'x_noauth') noNeg[l][k] = T[l][k]; } return { langs: Object.keys(T), out, all: JSON.stringify(noNeg) }; }); /* x_noauth (raportul HTML) conține intenționat, în negație, „nu dovedește autenticitatea”; restul dicționarului nu are voie să afirme autenticitate */
   eq(info.langs, ['ro', 'en', 'fr', 'it', 'es', 'pt', 'hu', 'de']);
   for (const l of info.langs) eq(info.out[l], { missing: [], extra: [], empty: [] }, l);
   assert(!/autentic|authentic|authentiq|hiteles|authentisch/i.test(info.all), 'termen interzis în dicționar');

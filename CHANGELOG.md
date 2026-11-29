@@ -1,5 +1,11 @@
 # Jurnal de modificări — Provenienta
 
+## 2.3.0 — 2026-11-29
+
+- Nou: „Descarcă raport HTML” — un singur fișier autonom (fără scripturi, cu CSP propriu `default-src 'none'`), cu aceleași secțiuni ca raportul Markdown și cu mențiunea afișată sus și jos că raportul **nu dovedește autenticitatea fișierului** (arată doar ce declară manifestul C2PA și ce a putut verifica local aplicația; absența sau prezența unui manifest nu spune dacă imaginea e reală sau falsă). Numele de fișier și valorile sunt scăpate ca text; fără numele fișierului nu apare niciun nume în raport. Textele noi în 8 limbi (cele neromâne, traduse asistat de AI, nerevizuite de vorbitori nativi).
+- Test nou: `tests/report-html.test.mjs` (Playwright, rețea blocată, fișiere sintetice): doctype/CSP, mențiunea ×2, niciun element activ chiar cu nume de fișier ostil, 8 limbi, descărcare prin buton, caz fără manifest.
+- Neschimbat: verificarea, formatul raportului JSON/Markdown, lista de încredere.
+
 ## 2.2.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii
