@@ -58,7 +58,7 @@ A francia, olasz, spanyol, portugál, magyar és német (fr, it, es, pt, hu, de)
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt a tároló gyökerében.
+Apache-2.0 — lásd a `LICENSE` fájlt a tároló gyökerében.
 
 ## Előzmények
 

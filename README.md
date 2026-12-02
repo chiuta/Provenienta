@@ -67,7 +67,7 @@ The translations into fr, it, es, pt, hu and de are machine translations and **h
 
 ## License
 
-MIT — see the `LICENSE` file at the repository root.
+Apache-2.0 — see the `LICENSE` file at the repository root.
 
 ## History
 

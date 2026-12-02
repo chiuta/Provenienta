@@ -73,7 +73,7 @@ Traducerile în fr, it, es, pt, hu și de sunt automate și **neverificate de vo
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE` din rădăcina depozitului.
+Apache-2.0 — vezi fișierul `LICENSE` din rădăcina depozitului.
 
 ## Istoric
 

@@ -58,7 +58,7 @@ Les traductions en fr, it, es, pt, hu et de sont automatiques et **non vérifié
 
 ## Licence
 
-MIT — voir le fichier `LICENSE` à la racine du dépôt.
+Apache-2.0 — voir le fichier `LICENSE` à la racine du dépôt.
 
 ## Historique
 

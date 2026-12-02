@@ -58,7 +58,7 @@ Le traduzioni in fr, it, es, pt, hu e de sono automatiche e **non verificate da 
 
 ## Licenza
 
-MIT — vedi il file `LICENSE` nella radice del repository.
+Apache-2.0 — vedi il file `LICENSE` nella radice del repository.
 
 ## Cronologia
 

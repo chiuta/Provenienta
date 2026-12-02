@@ -58,7 +58,7 @@ Las traducciones al fr, it, es, pt, hu y de son automáticas y **no han sido ver
 
 ## Licencia
 
-MIT — véase el archivo `LICENSE` en la raíz del repositorio.
+Apache-2.0 — véase el archivo `LICENSE` en la raíz del repositorio.
 
 ## Historial
 
