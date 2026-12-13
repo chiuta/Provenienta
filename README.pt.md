@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Português** · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limites:** Experimental. Uma assinatura válida mostra quem assinou e que o ficheiro não foi alterado depois; não prova que a imagem seja autêntica. A aplicação não inclui a lista de confiança oficial C2PA (pode importar certificados manualmente), pelo que um resultado típico é «assinado, mas por um emissor desconhecido». A revogação (OCSP/CRL) e as assinaturas de carimbo de data/hora não são verificadas. Os analisadores CBOR, ASN.1 e X.509 são nossos e foram testados apenas em ficheiros sintéticos e alguns ficheiros de teste do c2pa-rs, não em ficheiros reais. Não tome decisões jurídicas ou editoriais com base nela sem uma segunda ferramenta (p. ex. c2patool).
+
 **Versão:** 2.2.5 · **Última atualização:** 2026-12-13
 
 **Estado:** experimental · **Offline:** completo

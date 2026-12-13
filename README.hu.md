@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · **Magyar**
 
+<!-- p0-notice -->
+> **Korlátok:** Kísérleti. Az érvényes aláírás megmutatja, ki írta alá, és hogy a fájlt azóta nem módosították; nem bizonyítja, hogy a kép hiteles. Az alkalmazás nem tartalmazza a hivatalos C2PA megbízhatósági listát (tanúsítványokat kézzel importálhat), ezért tipikus eredmény: „aláírt, de ismeretlen kibocsátótól”. A visszavonást (OCSP/CRL) és az időbélyeg-aláírásokat nem ellenőrzi. A CBOR-, ASN.1- és X.509-elemzők saját fejlesztésűek, és csak szintetikus fájlokon és néhány c2pa-rs tesztfájlon próbáltuk ki őket, valódi fájlokon nem. Jogi vagy szerkesztői döntést ne hozzon rá alapozva második eszköz (pl. c2patool) nélkül.
+
 **Verzió:** 2.2.5 · **Utolsó frissítés:** 2026-12-13
 
 **Állapot:** kísérleti · **Offline:** teljes

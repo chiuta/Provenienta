@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · **Español** · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Límites:** Experimental. Una firma válida muestra quién firmó y que el archivo no se modificó después; no prueba que la imagen sea auténtica. La app no incluye la lista de confianza oficial de C2PA (puedes importar certificados a mano), por lo que un resultado típico es «firmado, pero por un emisor desconocido». No se comprueban la revocación (OCSP/CRL) ni las firmas de sello de tiempo. Los analizadores CBOR, ASN.1 y X.509 son propios y solo se probaron con archivos sintéticos y unos pocos archivos de prueba de c2pa-rs, no con archivos reales. No tomes decisiones legales ni editoriales basándote en ella sin una segunda herramienta (p. ej. c2patool).
+
 **Versión:** 2.2.5 · **Última actualización:** 2026-12-13
 
 **Estado:** experimental · **Sin conexión:** completo

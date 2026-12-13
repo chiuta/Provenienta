@@ -2,6 +2,9 @@
 
 [English](README.md) · **Română** · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limite:** Experimental. O semnătură validă arată cine a semnat și că fișierul nu a fost modificat ulterior; nu dovedește că imaginea este autentică. Aplicația nu include lista oficială de încredere C2PA (poți importa manual certificate), deci un rezultat tipic este „semnat, dar de un emitent necunoscut". Revocarea (OCSP/CRL) și semnătura de timestamp nu sunt verificate. Parserele CBOR, ASN.1 și X.509 sunt scrise de noi și au fost testate doar pe fișiere sintetice și pe câteva fișiere de test c2pa-rs, nu pe fișiere reale. Nu lua decizii juridice sau editoriale pe baza ei fără un al doilea instrument (de ex. c2patool).
+
 **Versiune:** 2.2.5 · **Ultima actualizare:** 2026-12-13
 
 **Stare:** experimental · **Offline:** complet

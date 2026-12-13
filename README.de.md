@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · **Deutsch** · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Grenzen:** Experimentell. Eine gültige Signatur zeigt, wer signiert hat und dass die Datei danach nicht verändert wurde; sie beweist nicht, dass das Bild echt ist. Die App enthält nicht die offizielle C2PA-Vertrauensliste (Zertifikate lassen sich manuell importieren); typisches Ergebnis ist daher „signiert, aber von einem unbekannten Aussteller“. Sperrprüfung (OCSP/CRL) und Zeitstempel-Signaturen werden nicht geprüft. Die CBOR-, ASN.1- und X.509-Parser sind eigene Entwicklungen und wurden nur mit synthetischen Dateien und einigen c2pa-rs-Testdateien getestet, nicht mit echten Dateien. Treffen Sie keine rechtlichen oder redaktionellen Entscheidungen allein darauf, ohne ein zweites Werkzeug (z. B. c2patool).
+
 **Version:** 2.2.5 · **Zuletzt aktualisiert:** 2026-12-13
 
 **Status:** experimentell · **Offline:** vollständig

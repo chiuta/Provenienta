@@ -2,6 +2,9 @@
 
 [English](README.md) · [Română](README.ro.md) · **Français** · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
 
+<!-- p0-notice -->
+> **Limites:** Expérimental. Une signature valide montre qui a signé et que le fichier n'a pas été modifié depuis ; elle ne prouve pas que l'image est authentique. L'application n'inclut pas la liste de confiance officielle C2PA (vous pouvez importer des certificats à la main) : un résultat typique est « signé, mais par un émetteur inconnu ». La révocation (OCSP/CRL) et les signatures d'horodatage ne sont pas vérifiées. Les analyseurs CBOR, ASN.1 et X.509 sont les nôtres et n'ont été testés que sur des fichiers synthétiques et quelques fichiers de test c2pa-rs, pas sur des fichiers réels. Ne fondez pas de décision juridique ou éditoriale dessus sans un second outil (p. ex. c2patool).
+
 **Version :** 2.2.5 · **Dernière mise à jour :** 2026-12-13
 
 **État :** expérimental · **Hors ligne :** complet
