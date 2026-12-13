@@ -1,5 +1,9 @@
 # Jurnal de modificări — Provenienta
 
+## Nepublicat
+
+- Un fișier lăsat în afara zonelor de încărcare nu mai deschide fișierul în browser (cu pierderea rezultatelor); se analizează în slotul A. Test: `tests/window-drop.test.mjs`
+
 ## 2.2.5 — 2026-12-13
 
 - **Securitate, lanțul de certificate:** un certificat care nu este autoritate de certificare nu mai poate emite alte certificate. Înainte, oricine avea un certificat obișnuit de semnatar emis de o ancoră din lista de încredere își putea emite singur un certificat cu orice nume, iar aplicația afișa semnătura ca venind de la un emitent de încredere. Acum se verifică `basicConstraints` (cA), `keyUsage` (keyCertSign, dacă există) și `pathLenConstraint`, atât între certificatele din fișier, cât și la ancora din listă; un astfel de lanț apare ca rupt, cu motivul afișat
