@@ -1,5 +1,11 @@
 # Jurnal de modificări — Provenienta
 
+## 2.2.5 — 2026-12-13
+
+- **Securitate, lanțul de certificate:** un certificat care nu este autoritate de certificare nu mai poate emite alte certificate. Înainte, oricine avea un certificat obișnuit de semnatar emis de o ancoră din lista de încredere își putea emite singur un certificat cu orice nume, iar aplicația afișa semnătura ca venind de la un emitent de încredere. Acum se verifică `basicConstraints` (cA), `keyUsage` (keyCertSign, dacă există) și `pathLenConstraint`, atât între certificatele din fișier, cât și la ancora din listă; un astfel de lanț apare ca rupt, cu motivul afișat
+- o ancoră care este certificat de semnatar (nu CA) rămâne de încredere doar pentru ea însăși
+- test nou, fără browser: `tests/chain-ca.test.mjs` (11 verificări)
+
 ## 2.2.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

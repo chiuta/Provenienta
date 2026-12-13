@@ -72,13 +72,13 @@ export function genKey(kind) {
 const certSigAlgFor = (key) => { const t = key.asymmetricKeyType; if (t === 'rsa') return 'rsa-sha256'; if (t === 'ed25519') return 'ed25519'; const c = key.asymmetricKeyDetails.namedCurve; return c === 'prime256v1' ? 'ecdsa-sha256' : c === 'secp384r1' ? 'ecdsa-sha384' : 'ecdsa-sha512'; };
 const hashOfCertAlg = (a) => a === 'ed25519' ? null : a.endsWith('384') ? 'sha384' : a.endsWith('512') ? 'sha512' : 'sha256';
 
-export function makeCert({ subject, issuer, pubKey, issuerKey, notBefore = new Date(Date.UTC(2026, 0, 1)), notAfter = new Date(Date.UTC(2126, 0, 1)), ca = false, serial = 1, eku = ['1.3.6.1.5.5.7.3.4'], ku = ['digitalSignature'] }) {
+export function makeCert({ subject, issuer, pubKey, issuerKey, notBefore = new Date(Date.UTC(2026, 0, 1)), notAfter = new Date(Date.UTC(2126, 0, 1)), ca = false, pathLen = null, serial = 1, eku = ['1.3.6.1.5.5.7.3.4'], ku = ['digitalSignature'] }) {
   const spki = pubKey.export({ type: 'spki', format: 'der' });
   const sigAlg = certSigAlgFor(issuerKey);
   const kuNames = ['digitalSignature', 'nonRepudiation', 'keyEncipherment', 'dataEncipherment', 'keyAgreement', 'keyCertSign', 'cRLSign'];
   let kbits = 0; for (const k of ku) kbits |= 0x80 >> kuNames.indexOf(k);
   const exts = [
-    seq(oid('2.5.29.19'), boolT(true), octet(seq(...(ca ? [boolT(true)] : [])))),
+    seq(oid('2.5.29.19'), boolT(true), octet(seq(...(ca ? [boolT(true), ...(pathLen === null ? [] : [int(pathLen)])] : [])))),
     seq(oid('2.5.29.15'), boolT(true), octet(bitstr(Buffer.from([kbits]), 1))),
     ...(eku.length ? [seq(oid('2.5.29.37'), octet(seq(...eku.map(oid))))] : []),
     seq(oid('2.5.29.14'), octet(octet(crypto.createHash('sha1').update(spki).digest()))),

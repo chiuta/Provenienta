@@ -2,9 +2,9 @@
   "schema": 1,
   "slug": "provenienta",
   "name": "Proveniență — C2PA",
-  "version": "2.2.4",
-  "updated": "2026-11-30",
-  "description": "Proveniență: verificator local, experimental, de manifeste C2PA / Content Credentials (JPEG, PNG, WebP, MP4/MOV/AVIF/HEIC, SVG). Citește manifestul, verifică semnătura și legătura cu fișierul; nu include lista de încredere C2PA.",
+  "version": "2.2.5",
+  "updated": "2026-12-13",
+  "description": "Verificator local, experimental, de manifeste C2PA / Content Credentials: citește manifestul, verifică semnătura și legătura cu fișierul. Fără rețea.",
   "egress": [],
   "permissions": [
     "serviceWorker",
@@ -13,8 +13,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 824294,
-  "sha256": "fb1b6944f880de26d3cff198ea671fa8a0267813ce36fb3c90935fc2ed8426cf",
+  "sizeBytes": 827719,
+  "sha256": "7dccbdfa4aee29f94eea4fff0026425a22758eb79b89d3a5f08905ddda26a455",
   "csp": {
     "present": true,
     "directives": {
