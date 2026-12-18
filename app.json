@@ -13,8 +13,8 @@
     "WebGL"
   ],
   "storageKeys": [],
-  "sizeBytes": 863584,
-  "sha256": "ad1cfe122f9b36c05d013b3aeb914685c7bfdcceca32458834e85946415cfe70",
+  "sizeBytes": 865199,
+  "sha256": "2312332493df7cb643b6552b44ee1486fc791731d16492f126173968fed10db5",
   "csp": {
     "present": true,
     "directives": {
@@ -94,7 +94,7 @@
   "selfSerializing": false,
   "quality": {
     "scores": {
-      "perf": 28,
+      "perf": 61,
       "a11y": 100,
       "bp": 100,
       "seo": 92
