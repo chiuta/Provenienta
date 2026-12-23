@@ -1,6 +1,6 @@
 # Proveniență (Provenienta)
 
-**English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md)
+**English** · [Română](README.ro.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Português](README.pt.md) · [Deutsch](README.de.md) · [Magyar](README.hu.md) · [Українська](README.uk.md) · [Romani čhib](README.rmy.md) · [Türkçe](README.tr.md) · [Qırımtatarca](README.crh.md) · [Русский](README.ru.md) · [Српски](README.sr.md) · [Slovenčina](README.sk.md) · [Български](README.bg.md) · [Hrvatski](README.hr.md) · [Ελληνικά](README.el.md) · [ייִדיש](README.yi.md) · [Čeština](README.cs.md) · [Polski](README.pl.md) · [Հայերեն](README.hy.md) · [Русиньскый язык](README.rue.md) · [Shqip](README.sq.md) · [Македонски](README.mk.md) · [Esperanto](README.eo.md) · [Latina](README.la.md)
 
 <!-- p0-notice -->
 > **Limits:** Experimental. A valid signature shows who signed and that the file was not changed afterwards; it does not prove that the image is authentic. The app does not include the official C2PA trust list (you can import certificates manually), so a typical result is "signed, but by an unknown issuer". Revocation (OCSP/CRL) and timestamp signatures are not checked. The CBOR, ASN.1 and X.509 parsers are our own and were tested only on synthetic files and a few c2pa-rs test files, not on real-world files. Do not base legal or editorial decisions on it without a second tool (e.g. c2patool).
