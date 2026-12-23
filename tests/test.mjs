@@ -97,8 +97,10 @@ await test('pornire: 0 erori, 0 CSP, 0 rețea, meta și versiune', async () => {
   assert(/manifest-src 'self'(;|$)/.test(csp) && /worker-src 'self' blob:(;|$)/.test(csp) && /img-src 'self' data: blob:/.test(csp), csp);
   // hash independent pentru TOATE scripturile inline executabile (kit, pwa, aplicație) + verificările kitului și PWA
   const scr = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/g)].filter((m) => !/\bsrc=/.test(m[1]) && !/type="application\/json"/.test(m[1]));
-  eq(scr.length, 3, 'kit + pwa + aplicație'); eq((ss.match(/sha256-/g) || []).length, 3, 'hash-uri');
-  for (const m of scr) assert(ss.includes("'sha256-" + crypto.createHash('sha256').update(m[2], 'utf8').digest('base64') + "'"), 'hash lipsă: ' + m[2].slice(0, 30));
+  // ld+json sunt date, nu cod. Blocurile executabile așteptate sunt numite: kit 1.8.x (compat, imp, kit, texturi), pwa, aplicație, anunț de actualizare.
+  const exe = scr.filter((m) => !/type="application\/ld\+json"/.test(m[1]));
+  eq(exe.map((m) => (/\bid="([^"]+)"/.exec(m[1]) || [, '-'])[1]), ['fff-compat', 'fff-imp', 'fff-kit', 'fff-mod-texturi', '-', '-', 'fff-upd'], 'kit + pwa + aplicație');
+  for (const m of exe) assert(ss.includes("'sha256-" + crypto.createHash('sha256').update(m[2], 'utf8').digest('base64') + "'"), 'hash lipsă: ' + m[2].slice(0, 30));
   for (const [mod, a] of [['build.mjs', 'check'], ['pwa/pwa.mjs', 'check']]) { const r = spawnSync(process.execPath, [path.join(KIT, mod), a, path.resolve(HERE, '..')], { encoding: 'utf8' }); assert(r.status === 0, mod + ' check: ' + r.stdout + r.stderr); }
   assert(!/CNRED/i.test(html));
   eq(netReqs, []);
